@@ -7,8 +7,8 @@ import java.util.stream.Collectors;
 public class Day1 {
     public static void main(String[] args) throws IOException {
 
-        System.out.println("Solution for Day 1 part 1 is: " + new Day1().solution(true) );
-        System.out.println("Solution for Day 1 part 2 is: " + new Day1().solution(false) );
+        System.out.println("Solution for Day 1 part 1 result: " + new Day1().solution(true) );
+        System.out.println("Solution for Day 1 part 2 result: " + new Day1().solution(false) );
     }
 
     private int solution(boolean orderDescending) throws IOException {
